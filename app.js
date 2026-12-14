@@ -5,7 +5,7 @@ const query = {
 
 function seachQuery (objeactSeach) {
     let searchQueryResult = '';
-    let startSeachQuery = 'https://example.com/page?';
+  
     let result = '';
 
     for (const k in objeactSeach) {
@@ -17,7 +17,7 @@ function seachQuery (objeactSeach) {
     } else {
         result = searchQueryResult;
     }
-    return startSeachQuery + result;
+    return result;
 }
 
 let res = seachQuery(query);
